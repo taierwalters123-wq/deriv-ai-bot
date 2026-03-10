@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Trading Bot Dashboard</title>
+
+</head>
+
+<body>
+
+<h1>Deriv Trading Bot</h1>
+
+<p>Status: <span id="status">Stopped</span></p>
+
+<button onclick="startBot()">Start Bot</button>
+
+<button onclick="stopBot()">Stop Bot</button>
+
+<h2>Trades</h2>
+
+<ul id="trades"></ul>
+
+<script>
+
+function startBot(){
+
+fetch("http://localhost:5000/start")
+
+}
+
+function stopBot(){
+
+fetch("http://localhost:5000/stop")
+
+}
+
+</script>
+
+</body>
+
+</html>
